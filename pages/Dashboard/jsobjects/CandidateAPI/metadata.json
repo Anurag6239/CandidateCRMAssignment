@@ -1,0 +1,16 @@
+{
+  "gitSyncId": "69eb0ea5dcafde1011574a2c_48a81168-1bda-48b1-a324-4361aa775b5d",
+  "id": "Dashboard_CandidateAPI",
+  "unpublishedCollection": {
+    "name": "CandidateAPI",
+    "pageId": "Dashboard",
+    "pluginId": "js-plugin",
+    "pluginType": "JS",
+    "variables": [
+      {
+        "name": "candidates",
+        "value": "[{\n  id: 1,\n  name: \"Rahul Sharma\",\n  email: \"rahul@gmail.com\",\n  phone: \"9876543210\",\n  role: \"QA Engineer\",\n  experience: 3,\n  location: \"Pune\",\n  status: \"Interview\",\n  stage: \"L1 Round\"\n}, {\n  id: 2,\n  name: \"Priya Singh\",\n  email: \"priya@gmail.com\",\n  phone: \"9876543211\",\n  role: \"SDET\",\n  experience: 4,\n  location: \"Bangalore\",\n  status: \"Offered\",\n  stage: \"HR Round\"\n}]"
+      }
+    ]
+  }
+}
